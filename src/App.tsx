@@ -5,7 +5,7 @@ import { useHeroScroll } from './useHeroScroll'
 import { useMenuMotion } from './useMenuMotion'
 import { imageProps, serviceImageSizes } from './images'
 
-const asset = (name: string) => `/assets/${name}`
+const asset = (name: string) => `assets/${name}`
 
 const services = [
   { title: 'Logo design', image: 'card1.png', icon: 'pen.svg' },

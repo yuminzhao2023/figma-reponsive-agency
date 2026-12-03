@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 import './lower-page.css'
 import { imageProps } from './images'
 
-const asset = (name: string) => `/assets/${name}`
+const asset = (name: string) => `assets/${name}`
 
 const testimonials = [
   {
